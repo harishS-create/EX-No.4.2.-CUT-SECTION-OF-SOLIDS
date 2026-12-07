@@ -44,6 +44,7 @@ step8:Revolve the 2D Profile into a 3D Solid & Create Cut Section: Select the Re
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="2382" height="1684" alt="4 2" src="https://github.com/user-attachments/assets/7183a3de-3ce8-4b34-92c6-e0b6ca32c56c" />
 
 
 ## RESULT:
